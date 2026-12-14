@@ -1,4 +1,4 @@
-package com.bouncybuddy.game;
+package com.xeontechnologies.bouncybuddy;
 
 import android.os.Bundle;
 import android.view.WindowManager;

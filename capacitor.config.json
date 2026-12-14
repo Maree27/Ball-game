@@ -1,5 +1,5 @@
 {
-  "appId": "com.bouncybuddy.game",
+  "appId": "com.xeontechnologies.bouncybuddy",
   "appName": "Bouncy Buddy",
   "webDir": "dist",
   "android": {

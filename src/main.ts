@@ -61,6 +61,7 @@ function home() {
         <button class="btn round yellow" id="buddies" aria-label="Buddies">😊</button>
         <button class="btn round green" id="music" aria-label="Music">${save.music ? '🎵' : '🔇'}</button>
       </div>
+      <div class="brand">by ${APP_CONFIG.developer}</div>
     </div>`);
   el.querySelector('#hero')!.appendChild(buddyCanvas(buddy(), 170));
   tap(el, '#play', levels);
@@ -312,7 +313,7 @@ function parents() {
         <div class="setting">Sounds <button class="btn small green" id="sfx">${save.sfx ? '✔' : '✖'}</button></div>
         <button class="link" id="privacy">Privacy policy</button>
         <button class="link" id="reset">Reset progress</button>
-        <div class="muted">${APP_CONFIG.appName} v${APP_CONFIG.version}. No accounts, no chat, no in-app purchases. Progress is saved only on this device.</div>
+        <div class="muted">${APP_CONFIG.appName} v${APP_CONFIG.version} by ${APP_CONFIG.developer}. No accounts, no chat, no in-app purchases. Progress is saved only on this device.</div>
         <button class="btn blue" id="close">OK</button>
       </div>
     </div>`);

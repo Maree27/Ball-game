@@ -1,5 +1,7 @@
 # Bouncy Buddy 🐣
 
+_by Xeon Technologies_
+
 A gentle, bright tile-hopping music game for little kids (ages 3+), built for Android.
 
 A round buddy hops forward one tile per beat. Slide a finger left or right to steer. Every tile you land on plays the next note of the song, so the child "plays" the tune by hopping. Missing a tile is never a game over: a fluffy cloud catches the buddy and the song keeps going. Every finished song earns at least one star.
@@ -62,7 +64,7 @@ What you need to do:
    - Fill the Data safety form (the app itself collects nothing; declare what the AdMob SDK collects for child-directed traffic).
    - Answer "Contains ads: Yes".
    - Content rating questionnaire (IARC).
-6. **App ID**: the package name is `com.bouncybuddy.game` (in `capacitor.config.json` and `android/app/build.gradle`). Change it before your first upload if you want a different one; it can't change later.
+6. **App ID**: the package name is `com.xeontechnologies.bouncybuddy` (in `capacitor.config.json` and `android/app/build.gradle`). Change it before your first upload if you want a different one; it can't change later.
 7. **Release build**: create an upload key in Android Studio (**Build → Generate Signed Bundle**) and upload the `.aab` to Play Console. Keep the keystore safe and never commit it.
 
 ## Project layout

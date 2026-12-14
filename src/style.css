@@ -245,6 +245,19 @@ body {
 .link { color: #3fa9f5; font-size: 18px; text-decoration: underline; background: none; border: none; font-family: inherit; cursor: pointer; }
 .muted { opacity: 0.7; font-size: 16px; text-align: center; }
 
+.brand {
+  position: absolute;
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.95);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
 .confetti { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .confetti i { position: absolute; top: -20px; width: 12px; height: 18px; border-radius: 3px; animation: fall linear forwards; }
 @keyframes fall { to { transform: translateY(110vh) rotate(720deg); } }

@@ -2,7 +2,7 @@
 
 _Last updated: [DATE]_
 
-Bouncy Buddy ("the app") is a game for young children made by [YOUR NAME / COMPANY] ("we").
+Bouncy Buddy ("the app") is a game for young children made by Xeon Technologies ("we").
 
 ## Information we collect
 

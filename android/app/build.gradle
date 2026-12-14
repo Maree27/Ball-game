@@ -8,10 +8,10 @@ def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
 android {
-    namespace = "com.bouncybuddy.game"
+    namespace = "com.xeontechnologies.bouncybuddy"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.bouncybuddy.game"
+        applicationId "com.xeontechnologies.bouncybuddy"
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode 1
         versionName "1.0"

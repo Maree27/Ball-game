@@ -1,0 +1,35 @@
+{
+  "name": "bouncy-buddy",
+  "version": "1.0.0",
+  "description": "Bouncy Buddy - a gentle tile-hopping music game for little kids",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maree27/Ball-game.git"
+  },
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Maree27/Ball-game/issues"
+  },
+  "homepage": "https://github.com/Maree27/Ball-game#readme",
+  "dependencies": {
+    "@capacitor-community/admob": "^9.0.0",
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@fontsource/fredoka": "^5.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "private": true,
+  "type": "module",
+  "author": "Xeon Technologies"
+}

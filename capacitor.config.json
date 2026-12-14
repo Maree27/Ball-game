@@ -1,0 +1,8 @@
+{
+  "appId": "com.xeontechnologies.bouncybuddy",
+  "appName": "Bouncy Buddy",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#8fd3ff"
+  }
+}

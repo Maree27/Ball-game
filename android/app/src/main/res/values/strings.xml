@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bouncy Buddy</string>
+    <string name="title_activity_main">Bouncy Buddy</string>
+    <string name="package_name">com.xeontechnologies.bouncybuddy</string>
+    <string name="custom_url_scheme">com.xeontechnologies.bouncybuddy</string>
+    <!-- AdMob App ID. This is Google's public TEST id. Replace with your own
+         (AdMob > Apps > App settings, looks like ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY). -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+</resources>
